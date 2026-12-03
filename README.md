@@ -187,7 +187,7 @@ The ontologies and vocabularies included in the graph are subject to their own l
 
 ## Citation
 
-> Christina Antenhofer, Elisabeth Gruber-Tokić, Gerald Hiebel, Ingrid Matschinegg, Milena Peralta Friedburg, Claudia Posch and Gerhard Rampl, *Inventaria Knowledge Graph*, University of Salzburg and University of Innsbruck, 2026. [DOI or URL]
+> Christina Antenhofer, Elisabeth Gruber-Tokić, Gerald Hiebel, Ingrid Matschinegg, Milena Peralta Friedburg, Claudia Posch and Gerhard Rampl, *Inventaria Knowledge Graph*, University of Salzburg and University of Innsbruck, 2026. DOI: 10.5281/zenodo.24562598
 
 ## Contact
 
